@@ -1,0 +1,5 @@
+{
+  "version": "1.1.0",
+  "release_notes": "Version 1.1.0: Informe Balance Karla completo (Siigo Nube 12 hojas + 4 archivos de carga, DIAN 15 hojas desde XML/ZIP directo con boveda SQLite por NIT, Hibrido Anual 9 hojas Vertical/Horizontal con notas, Clasificador Inteligente de Proveedores editable por NIT, Cruce DIAN vs Siigo, notas explicativas en cada hoja sin tocar datos, validacion de archivos obligatorios/faltantes, correccion de comas en cantidades, anchos KPI y empaquetado standalone con motor DIAN incluido).",
+  "download_url": "https://github.com/contatotal03-ship-it/karla-descargas/releases/latest/download/Informe_Balance_Karla_v1.1.0.zip"
+}
